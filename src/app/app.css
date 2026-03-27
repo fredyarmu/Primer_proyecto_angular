@@ -1,0 +1,11 @@
+/* en este css solo le doy estilos a mi componente principal o de inicio*/
+h1{
+    text-align: center;
+    color: blue;
+}
+button {
+  display: block;
+  margin: 0 auto;
+  font-size: 20px;
+  
+}
